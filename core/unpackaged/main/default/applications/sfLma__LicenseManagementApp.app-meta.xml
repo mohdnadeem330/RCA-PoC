@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <defaultLandingTab>standard-home</defaultLandingTab>
+    <description>License Manager tracks the Packages, Versions, and Licenses associated with one or more Managed Apps. Leads management support is also provided.</description>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>License Management App</label>
+    <tabs>standard-Lead</tabs>
+    <tabs>sfLma__License__c</tabs>
+    <tabs>sfLma__Package__c</tabs>
+    <tabs>sfLma__Package_Version__c</tabs>
+    <tabs>standard-report</tabs>
+    <tabs>standard-Dashboard</tabs>
+    <tabs>standard-Document</tabs>
+    <tabs>sfLma__Subscriber_Support</tabs>
+</CustomApplication>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ApexEmailNotifications xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apexEmailNotification>
+        <user>mohd_nadeem60@yahoo.com</user>
+    </apexEmailNotification>
+    <apexEmailNotification>
+        <email>00Dao0000035297EAA+39c1b8ec-3705-465a-8967-0653d018ac65@eu.platform.gearset.com</email>
+    </apexEmailNotification>
+    <apexEmailNotification>
+        <email>mohd_nadeem60@yahoo.com</email>
+    </apexEmailNotification>
+</ApexEmailNotifications>
